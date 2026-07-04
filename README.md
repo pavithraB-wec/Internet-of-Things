@@ -1,20 +1,32 @@
 <div align="center">
 
-# 🌐 Internet of Things (IoT) — The Complete Guide
-### From Sensors to Smart Grids: A Full-Spectrum Reference
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,100:0F172A&height=220&section=header&text=Internet%20of%20Things&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=The%20Complete%20A-to-Z%20Guide&descAlignY=52&descSize=20&descAlign=50" width="100%"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&multiline=true&width=780&height=90&lines=From+Sensors+to+Smart+Grids;21.1+Billion+Devices+and+Climbing+%F0%9F%93%A1;Zigbee+%7C+MQTT+%7C+Web+of+Things+%7C+Smart+Grid+%7C+EV+Charging;A+Full-Spectrum%2C+Continuously-Updated+Reference" alt="Typing SVG" />
+</a>
+
+<br/>
 
 ![IoT](https://img.shields.io/badge/Domain-Internet%20of%20Things-22C55E?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Actively%20Maintained-0F172A?style=for-the-badge)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
+<img src="https://komarev.com/ghpvc/?username=pavithraB-wec&label=Repo%20Views&color=22C55E&style=for-the-badge" alt="views"/>
+
 **Maintained by [@pavithraB-wec](https://github.com/pavithraB-wec)**
 
 *A single, exhaustive repository covering IoT theory, protocols, architectures, security, business models, and real-world applications — structured as a full semester course and expanded with practical context.*
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22C55E,100:0F172A&height=3&width=1000" width="100%"/>
+
 </div>
 
 ---
+
+<img width="1600" height="552" alt="iot2" src="https://github.com/user-attachments/assets/f4358a4c-38be-459c-91ca-09c724dc87c6" />
+
 
 ## 📌 Why This Repository Exists
 
@@ -262,6 +274,10 @@ IoT security is uniquely hard because of the domain's structural constraints:
 
 ---
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F172A,100:22C55E&height=90&text=UNIT%20II&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=60" width="100%"/>
+</div>
+
 ## Unit II — IoT Protocols and Applications
 
 ### 2.1 Protocol Standardization Efforts
@@ -418,6 +434,10 @@ flowchart BT
 
 ---
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F172A,100:22C55E&height=90&text=UNIT%20III&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=60" width="100%"/>
+</div>
+
 ## Unit III — Web of Things & Cloud of Things
 
 ### 3.1 Web of Things vs Internet of Things
@@ -527,6 +547,10 @@ The CoT architecture's core value: it decouples the *scale* of device deployment
 
 ---
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F172A,100:22C55E&height=90&text=UNIT%20IV&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=60" width="100%"/>
+</div>
+
 ## Unit IV — Integrated Internet of Things
 
 ### 4.1 Integrated Billing Solutions in IoT
@@ -604,6 +628,10 @@ The **Small-World Phenomenon** (popularly known as "six degrees of separation," 
 
 ---
 
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F172A,100:22C55E&height=90&text=UNIT%20V&fontSize=30&fontColor=ffffff&animation=twinkling&fontAlignY=60" width="100%"/>
+</div>
+
 ## Unit V — Applications
 
 ### 5.1 IoT for Autonomy & Agility in Collaborative Production Environments
@@ -663,6 +691,10 @@ IoT is foundational to modern **EV (Electric Vehicle) charging infrastructure**,
 - **Billing integration** — ties directly back to Unit IV's billing models: usage-based (per kWh), time-of-use pricing, and subscription-based charging network access are all live commercial patterns today.
 
 ---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0F172A,100:22C55E&height=90&text=REFERENCE&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=60" width="100%"/>
+</div>
 
 ## 📚 Glossary A–Z
 
@@ -724,8 +756,29 @@ Maintained by **Pavithra**, B.Tech Information Science & Engineering student, Wo
 
 **⭐ If this repository helped you understand IoT more deeply, consider starring it — and feel free to open issues/PRs with corrections, additions, or newer standards updates (e.g., Matter/Thread developments, new LPWAN protocols).**
 
+<div align="center">
+
+<a href="https://github.com/pavithraB-wec">
+  <img src="https://img.shields.io/github/stars/pavithraB-wec?style=social" alt="GitHub stars"/>
+</a>
+&nbsp;
+<a href="https://github.com/pavithraB-wec">
+  <img src="https://img.shields.io/github/followers/pavithraB-wec?style=social" alt="GitHub followers"/>
+</a>
+
+</div>
+
 ---
 
 ## 📄 License
 
+This repository is released under the **MIT License** — free to use, share, and adapt with attribution.
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1500&color=0F172A&center=true&vCenter=true&width=600&lines=Thanks+for+reading+all+the+way+down+%F0%9F%91%80;Star+the+repo+if+it+helped+you+%E2%AD%90;Built+and+maintained+by+%40pavithraB-wec" alt="Footer Typing SVG"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:22C55E&height=150&section=footer" width="100%"/>
+
+</div>
 This repository is released under the **MIT License** — free to use, share, and adapt with attribution.
